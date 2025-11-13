@@ -1,4 +1,4 @@
-# Juliani CV v10 - Final (Static Navbar)
+## Juliani CV v10 - Final (Static Navbar)
 
 This is the final version with static navbar and full pages (Home, About, Gallery, Skills, More Detail).
 Tech: React + Vite + TailwindCSS 3.4.10
@@ -11,3 +11,6 @@ Tech: React + Vite + TailwindCSS 3.4.10
 Notes:
 - The app reads data from db.json using native JSON import (no json-server required).
 - Replace images in public/images/ with real photos.
+=======
+# MID-FED
+Making my personal website
