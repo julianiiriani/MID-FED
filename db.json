@@ -1,0 +1,88 @@
+{
+  "profile": {
+    "name": "Juliani Iriani",
+    "nickname": "Juli",
+    "description": "Lahir dan besar di Timika, Papua. Sekarang kuliah di Universitas Klabat, Fakultas Ilmu Komputer, Jurusan Sistem Informasi. Pecinta F1 dan Taylor Swift.",
+    "personality": "A risk taker, good at working under pressure, never afraid to do anything, care-free, a sunshine person, good at decision-making."
+  },
+  "skills": {
+    "tech": [
+      "UI/UX Design (Figma)",
+      "Design (passion)",
+      "Python"
+    ],
+    "languages": [
+      {
+        "name": "Bahasa Indonesia",
+        "level": 5
+      },
+      {
+        "name": "English",
+        "level": 4
+      },
+      {
+        "name": "Italian",
+        "level": 3
+      },
+      {
+        "name": "French",
+        "level": 1
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "id": 1,
+      "image": "public/images/1.jpg"
+    },
+    {
+      "id": 2,
+      "image": "public/images/2.jpg"
+    },
+    {
+      "id": 3,
+      "image": "public/images/3.jpg"
+    },
+    {
+      "id": 4,
+      "image": "public/images/4.jpg"
+    },
+    {
+      "id": 5,
+      "image": "public/images/5.jpg"
+    },
+    {
+      "id": 6,
+      "image": "public/images/6.jpg"
+    },
+    {
+      "id": 7,
+      "image": "public/images/7.jpg"
+    },
+    {
+      "id": 8,
+      "image": "public/images/8.jpg"
+    },
+    {
+      "id": 9,
+      "image": "public/images/9.jpg"
+    },
+    {
+      "id": 10,
+      "image": "public/images/10.jpg"
+    },
+    {
+      "id": 11,
+      "image": "public/images/11.jpg"
+    },
+    {
+      "id": 12,
+      "image": "public/images/12.jpg"
+    }
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/julianiiriani",
+    "facebook": "https://m.facebook.com/juliriangie",
+    "whatsapp": "https://wa.me/6282116059425"
+  }
+}
